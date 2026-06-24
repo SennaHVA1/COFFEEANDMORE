@@ -50,7 +50,7 @@ em{font-style:italic;color:var(--caramel)}
   max-width:var(--maxw);margin:0 auto;padding:0 clamp(1.25rem,5vw,4rem);
   display:flex;align-items:center;justify-content:space-between;gap:1rem;
 }
-.nav__brand img{height:42px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.15))}
+.nav__brand img{height:58px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.15))}
 .nav__links{display:flex;align-items:center;gap:2rem}
 .nav__links a{font-size:.92rem;font-weight:500;color:var(--espresso);transition:color .2s}
 .nav.scrolled .nav__links a{color:var(--ink)}
