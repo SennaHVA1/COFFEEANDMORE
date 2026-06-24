@@ -1,8 +1,13 @@
-// Nav background on scroll
+// Nav background + back-to-top on scroll
 const nav = document.getElementById('nav');
-const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+const toTop = document.getElementById('toTop');
+const onScroll = () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+  toTop.classList.toggle('show', window.scrollY > 600);
+};
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
+toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 // Mobile menu
 const burger = document.getElementById('burger');
